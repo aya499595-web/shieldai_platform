@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>درع الذكاء | CyberAI Shield — كشف الهاك والذكاء الاصطناعي</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <div class="brand" id="brandBtn">
+        <div class="brand-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="M9 12l2 2 4-4"/>
+          </svg>
+        </div>
+        <span>درع الذكاء <small class="text-cyan" style="font-size:0.78rem;">CyberAI</small></span>
+      </div>
+
+      <nav class="nav-links hidden" id="dashNavLinks">
+        <button class="nav-tab active" data-dash-tab="links-files">🔗 الروابط والملفات</button>
+        <button class="nav-tab" data-dash-tab="media">🖼️ الصور والفيديوهات</button>
+        <button class="nav-tab" data-dash-tab="lab">🧬 مختبر المناعة والتوعية</button>
+        <button class="nav-tab" data-dash-tab="advisor">🤖 المستشار الأمني</button>
+        <button class="nav-tab" data-dash-tab="history">📊 السجل والتقارير</button>
+      </nav>
+
+      <div style="display:flex;align-items:center;gap:10px;">
+        <button class="btn btn-primary btn-sm" id="guestLoginBtn">تسجيل الدخول</button>
+        <div class="user-pill hidden" id="userPillBox">
+          <span>👤 <strong id="userDisplayName">مستخدم</strong></span>
+          <button class="btn btn-outline btn-sm" id="logoutBtn" style="padding:4px 10px;">خروج</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- VIEW 1: Landing / Simple Intro -->
+  <main id="viewLanding" class="container">
+    <section class="hero">
+      <div>
+        <span class="badge badge-cyan">🛡️ منصة الفحص الجنائي وكشف الذكاء الاصطناعي</span>
+        <h1>اكتشف <span class="text-cyan">الهاك والتهديدات</span> ونسبة <span class="text-violet">الذكاء الاصطناعي</span> في ثوانٍ</h1>
+        <p>
+          منصة <strong>درع الذكاء (CyberAI Shield)</strong> تحميك من الروابط والملفات المتهكرة، وتحلل الصور والفيديوهات ومستندات الـ PDF لتحديد نسبة استخدام الذكاء الاصطناعي فيها بدقة، مع مستشار أمني ذكي وتقارير رسمية جاهزة.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="heroStartBtn">ابدأ الآن — تسجيل الدخول</button>
+          <button class="btn btn-outline" id="heroDemoBtn">⚡ دخول سريع بالحساب التجريبي</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <strong>ماذا تفعل المنصة لك؟</strong>
+          <span class="badge badge-violet">يعمل أوفلاين + تقارير فورية</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <div class="indicator-item">
+            <strong>1. فحص الروابط والملفات والـ PDFs</strong>
+            <div class="text-muted" style="font-size:0.86rem;">كشف روابط التصيد والملفات المتهكرة + قياس نسبة الـ AI داخل مستندات PDF.</div>
+          </div>
+          <div class="indicator-item">
+            <strong>2. فحص الصور والفيديوهات (AI &amp; Hack)</strong>
+            <div class="text-muted" style="font-size:0.86rem;">تقدير نسبة الـ AI / Deepfake مع خريطة تباين البكسلات وكشف الأكواد المخفية.</div>
+          </div>
+          <div class="indicator-item">
+            <strong>3. مستشار أمني ذكي + تقارير رسمية</strong>
+            <div class="text-muted" style="font-size:0.86rem;">شات بوت يشرح لك إيه هو الهاك وإزاي تتفاداه وتوعي نفسك مع تصدير تقارير فورية.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps-strip">
+      <div class="step-box"><span class="badge badge-cyan">الخطوة 1</span><h4 style="margin-top:8px;">تعريف سريع</h4><p class="text-muted" style="font-size:0.86rem;">تتعرف على قدرات المنصة وتنتقل مباشرة لتسجيل الدخول.</p></div>
+      <div class="step-box"><span class="badge badge-violet">الخطوة 2</span><h4 style="margin-top:8px;">تسجيل الدخول</h4><p class="text-muted" style="font-size:0.86rem;">دخول بحسابك أو بحساب تجريبي بضغطة واحدة.</p></div>
+      <div class="step-box"><span class="badge badge-safe">الخطوة 3</span><h4 style="margin-top:8px;">قسم الروابط والملفات</h4><p class="text-muted" style="font-size:0.86rem;">مكان مخصص لفحص الروابط والملفات ومستندات الـ PDF.</p></div>
+      <div class="step-box"><span class="badge badge-warn">الخطوة 4</span><h4 style="margin-top:8px;">قسم الصور والفيديوهات</h4><p class="text-muted" style="font-size:0.86rem;">مكان مخصص لفحص الصور والفيديوهات ونسبة الـ AI فيها.</p></div>
+    </section>
+  </main>
+
+  <!-- VIEW 2: Auth (Login / Register) -->
+  <section id="viewAuth" class="auth-wrapper hidden">
+    <div class="auth-card">
+      <div style="text-align:center;margin-bottom:18px;">
+        <span class="badge badge-cyan">🔐 بوابة الدخول الآمنة</span>
+        <h2 style="margin-top:10px;">مرحباً بك في درع الذكاء</h2>
+        <p class="text-muted" style="font-size:0.9rem;">سجّل دخولك للوصول إلى لوحة فحص الروابط والملفات والميديا والمستشار الذكي</p>
+      </div>
+
+      <div class="auth-tabs">
+        <button class="auth-tab active" id="authTabLogin">تسجيل الدخول</button>
+        <button class="auth-tab" id="authTabReg">إنشاء حساب جديد</button>
+      </div>
+
+      <form id="authForm">
+        <div class="form-group hidden" id="nameGroup">
+          <label for="authName">الاسم الكامل</label>
+          <input class="input" id="authName" type="text" placeholder="مثال: سارة أحمد">
+        </div>
+        <div class="form-group">
+          <label for="authEmail">البريد الإلكتروني</label>
+          <input class="input" id="authEmail" type="email" value="user@cyberai.local" required>
+        </div>
+        <div class="form-group">
+          <label for="authPass">كلمة المرور</label>
+          <input class="input" id="authPass" type="password" value="123456" required>
+        </div>
+        <button type="submit" class="btn btn-primary" id="authSubmitBtn" style="width:100%;">تسجيل الدخول للمنصة</button>
+      </form>
+
+      <div style="margin-top:14px;text-align:center;">
+        <button class="btn btn-outline" id="quickDemoAuthBtn" style="width:100%;">⚡ دخول سريع بدون كتابة بيانات (حساب تجريبي)</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 3: Main Dashboard -->
+  <main id="viewDashboard" class="container dash-main hidden">
+    <!-- Top KPI Stats -->
+    <section class="stats-row">
+      <div class="stat-card"><div class="stat-label">إجمالي الفحوصات</div><div class="stat-val text-cyan" id="statTotal">0</div></div>
+      <div class="stat-card"><div class="stat-label">عناصر متهكرة / خطيرة</div><div class="stat-val text-danger" id="statHacked">0</div></div>
+      <div class="stat-card"><div class="stat-label">متوسط نسبة الـ AI المرصودة</div><div class="stat-val text-violet" id="statAiAvg">0%</div></div>
+      <div class="stat-card"><div class="stat-label">مؤشر المناعة الرقمية</div><div class="stat-val text-safe" id="statImmunity">60%</div></div>
+    </section>
+
+    <!-- TAB 1: Links & Files (Dedicated Section) -->
+    <section id="tab-links-files">
+      <div class="scanner-grid">
+        <!-- URL Scanner -->
+        <div class="card">
+          <div class="card-header">
+            <h3>🔗 فحص الروابط (URL Scanner)</h3>
+            <span class="badge badge-cyan">كشف التصيد والتهكير</span>
+          </div>
+          <p class="text-muted" style="font-size:0.9rem;margin-bottom:14px;">الصق أي رابط للتأكد من خلوه من التصيد الاحتيالي، تشابه الحروف، أو حقن الأكواد الخبيثة.</p>
+          <div style="display:flex;gap:8px;">
+            <input class="input mono" id="urlInput" type="text" placeholder="https://example.com/login">
+            <button class="btn btn-primary" id="scanUrlBtn">فحص</button>
+          </div>
+          <div class="preset-row">
+            <button class="btn btn-outline btn-sm" data-url-preset="https://www.wikipedia.org/wiki/Cybersecurity">تجربة رابط آمن</button>
+            <button class="btn btn-outline btn-sm" data-url-preset="http://xn--paypa1-verify-secure.xyz/login-bank?token=<script>">تجربة رابط متهكر</button>
+          </div>
+        </div>
+
+        <!-- File & PDF Scanner -->
+        <div class="card">
+          <div class="card-header">
+            <h3>📁 فحص الملفات والـ PDFs</h3>
+            <span class="badge badge-violet">هاك + نسبة AI في الـ PDF</span>
+          </div>
+          <div class="dropzone" id="fileDropzone">
+            <div style="font-size:1.6rem;">📄</div>
+            <strong>اسحب الملف أو الـ PDF هنا أو اضغط للاختيار</strong>
+            <div class="text-muted" style="font-size:0.84rem;margin-top:4px;">يفحص البصمة الثنائية، أكواد الـ PDF الخبيثة، ونسبة كتابته بالـ AI</div>
+            <input type="file" id="fileInput" class="hidden">
+          </div>
+          <div class="preset-row">
+            <button class="btn btn-outline btn-sm" data-pdf-preset="safe">PDF رسمي آمن</button>
+            <button class="btn btn-outline btn-sm" data-pdf-preset="ai">PDF مولد بالـ AI</button>
+            <button class="btn btn-outline btn-sm" data-pdf-preset="hacked">PDF متهكر (/JavaScript)</button>
+          </div>
+        </div>
+      </div>
+      <div id="linksFilesResult"></div>
+    </section>
+
+    <!-- TAB 2: Images & Videos (Dedicated Section) -->
+    <section id="tab-media" class="hidden">
+      <div class="scanner-grid">
+        <!-- Image Scanner -->
+        <div class="card">
+          <div class="card-header">
+            <h3>🖼️ فحص الصور (AI + Hack)</h3>
+            <span class="badge badge-violet">نسبة AI + خريطة التباين</span>
+          </div>
+          <div class="dropzone" id="imgDropzone">
+            <div style="font-size:1.6rem;">🖼️</div>
+            <strong>اسحب الصورة هنا أو اضغط للاختيار</strong>
+            <div class="text-muted" style="font-size:0.84rem;margin-top:4px;">PNG, JPG, WebP — كشف التوليد بالـ AI وحقن الأكواد داخل الصورة</div>
+            <input type="file" id="imgInput" accept="image/*" class="hidden">
+          </div>
+          <div class="preset-row">
+            <button class="btn btn-outline btn-sm" data-img-preset="safe">صورة كاميرا حقيقية</button>
+            <button class="btn btn-outline btn-sm" data-img-preset="ai">صورة مولدة بالـ AI</button>
+            <button class="btn btn-outline btn-sm" data-img-preset="hacked">صورة محقونة بكود</button>
+          </div>
+        </div>
+
+        <!-- Video Scanner -->
+        <div class="card">
+          <div class="card-header">
+            <h3>🎬 فحص الفيديوهات (AI / Deepfake + Hack)</h3>
+            <span class="badge badge-cyan">كشف التزييف والتهكير</span>
+          </div>
+          <div class="dropzone" id="vidDropzone">
+            <div style="font-size:1.6rem;">🎥</div>
+            <strong>اسحب الفيديو هنا أو اضغط للاختيار</strong>
+            <div class="text-muted" style="font-size:0.84rem;margin-top:4px;">MP4, WebM, MOV — تقدير نسبة الـ AI / Deepfake وفحص الحاوية</div>
+            <input type="file" id="vidInput" accept="video/*" class="hidden">
+          </div>
+          <div class="preset-row">
+            <button class="btn btn-outline btn-sm" data-vid-preset="safe">فيديو تصوير طبيعي</button>
+            <button class="btn btn-outline btn-sm" data-vid-preset="ai">فيديو Deepfake / AI</button>
+            <button class="btn btn-outline btn-sm" data-vid-preset="hacked">فيديو متنكر بملف خبيث</button>
+          </div>
+        </div>
+      </div>
+      <div id="mediaResult"></div>
+    </section>
+
+    <!-- TAB 3: Innovative Cyber Immunity Lab -->
+    <section id="tab-lab" class="hidden">
+      <div class="scanner-grid">
+        <div class="card">
+          <div class="card-header">
+            <h3>🧬 تشريح الهجمات (كيف يحدث الهاك؟)</h3>
+            <span class="badge badge-cyan">توعية بصرية تفاعلية</span>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:12px;">
+            <div class="indicator-item">
+              <strong>1. هجوم الرابط المزيف (Phishing &amp; Homograph)</strong>
+              <div class="text-muted" style="font-size:0.86rem;">يستبدل المخترق حرفاً واحداً (مثل <span class="mono">paypa1.com</span>) أو يستخدم ترميز <span class="mono">xn--</span> لسرقة بيانات الدخول.</div>
+            </div>
+            <div class="indicator-item">
+              <strong>2. فخ الـ PDF والامتداد المزدوج</strong>
+              <div class="text-muted" style="font-size:0.86rem;">يُخفي أوامر <span class="mono">/OpenAction</span> و <span class="mono">/JavaScript</span> داخل الفاتورة لتشغيل برمجية خبيثة فور الفتح.</div>
+            </div>
+            <div class="indicator-item">
+              <strong>3. الصور الملغومة والتزييف العميق (Polyglot &amp; Deepfake)</strong>
+              <div class="text-muted" style="font-size:0.86rem;">يتم دمج كود برمجي بعد نهاية الصورة، أو توليد فيديو/صوت بالـ AI لانتحال شخصية موثوقة.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3>🛡️ اختبار المناعة الرقمية السريع</h3>
+            <span class="badge badge-safe">ارفع وعيك الأمني</span>
+          </div>
+          <div id="quizContainer"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: Dedicated Full Chatbot Advisor -->
+    <section id="tab-advisor" class="hidden">
+      <div class="chat-embedded">
+        <div class="chat-head">
+          <div>
+            <strong>🤖 المستشار الأمني الذكي (CyberAI Advisor)</strong>
+            <div style="font-size:0.78rem;color:var(--text-secondary);">متصل بنتائج فحوصاتك وجاهز لتصدير محادثات التوعية للتقارير</div>
+          </div>
+          <button class="btn btn-outline btn-sm" id="exportChatBtn">📥 تصدير المحادثة للتقرير</button>
+        </div>
+        <div class="chat-messages" id="embeddedMessages"></div>
+        <div class="chat-chips">
+          <button class="chip" data-chat-chip="إيه هو الهاك؟">إيه هو الهاك؟</button>
+          <button class="chip" data-chat-chip="إزاي أتفادى الهاك؟">إزاي أتفادى الهاك؟</button>
+          <button class="chip" data-chat-chip="إزاي أوعي نفسي من الاختراق؟">إزاي أوعي نفسي؟</button>
+          <button class="chip" data-chat-chip="إزاي بتكشفوا نسبة الـ AI في الصور والـ PDF؟">إزاي بتكشفوا الـ AI؟</button>
+          <button class="chip" data-chat-chip="اشرح لي نتيجة آخر فحص عملته">اشرح آخر فحص</button>
+        </div>
+        <form class="chat-input-row" id="embeddedForm">
+          <input class="input" id="embeddedInput" type="text" placeholder="اكتب سؤالك عن الهاك، الحماية، أو نتائج الفحص...">
+          <button type="submit" class="btn btn-primary">إرسال</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- TAB 5: History & Reports -->
+    <section id="tab-history" class="hidden">
+      <div class="card">
+        <div class="card-header">
+          <h3>📊 سجل الفحوصات والتقارير الرسمية</h3>
+          <button class="btn btn-outline btn-sm" id="clearHistoryBtn">مسح السجل</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>العنصر المفحوص</th>
+                <th>النوع</th>
+                <th>حالة التهكير</th>
+                <th>نسبة AI</th>
+                <th>الوقت</th>
+                <th>التقرير</th>
+              </tr>
+            </thead>
+            <tbody id="historyTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Chatbot FAB & Drawer -->
+  <button class="chat-fab" id="chatFab" title="افتح المستشار الأمني">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+    </svg>
+  </button>
+
+  <aside class="chat-drawer hidden" id="chatDrawer">
+    <div class="chat-head">
+      <strong>🤖 المستشار الأمني</strong>
+      <button class="btn btn-outline btn-sm" id="closeChatBtn">إغلاق</button>
+    </div>
+    <div class="chat-messages" id="drawerMessages"></div>
+    <div class="chat-chips">
+      <button class="chip" data-chat-chip="إيه هو الهاك؟">إيه هو الهاك؟</button>
+      <button class="chip" data-chat-chip="إزاي أتفادى الهاك؟">إزاي أتفاداه؟</button>
+      <button class="chip" data-chat-chip="إزاي أوعي نفسي من الاختراق؟">إزاي أوعي نفسي؟</button>
+      <button class="chip" data-chat-chip="اشرح لي نتيجة آخر فحص عملته">آخر فحص</button>
+    </div>
+    <form class="chat-input-row" id="drawerForm">
+      <input class="input" id="drawerInput" type="text" placeholder="اسألني أي سؤال أمني...">
+      <button type="submit" class="btn btn-primary btn-sm">إرسال</button>
+    </form>
+  </aside>
+
+  <!-- Official Report Modal -->
+  <div class="modal-backdrop hidden" id="reportModal">
+    <div class="modal-box">
+      <div id="reportContent"></div>
+      <div class="no-print" style="display:flex;gap:10px;justify-content:flex-end;margin-top:20px;flex-wrap:wrap;">
+        <button class="btn btn-primary" id="printReportBtn">🖨️ طباعة / حفظ كـ PDF</button>
+        <button class="btn btn-violet" id="downloadJsonBtn">📥 تحميل JSON</button>
+        <button class="btn btn-outline" id="closeModalBtn">إغلاق</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast hidden" id="toastBox"></div>
+
+  <script src="js/forensics.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
